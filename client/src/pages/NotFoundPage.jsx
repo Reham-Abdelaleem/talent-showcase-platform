@@ -1,0 +1,10 @@
+import { Link } from 'react-router-dom';
+
+export default function NotFoundPage() {
+  return (
+    <div className="narrow-page">
+      <h1>Page not found</h1>
+      <p><Link to="/">Go to talent search</Link></p>
+    </div>
+  );
+}
