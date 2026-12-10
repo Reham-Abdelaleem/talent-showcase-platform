@@ -1,0 +1,31 @@
+learner_id,full_name,primary_track,sprint_completion_rate,ai_grader_score,top_skills,availability_status
+LRN-1001,Ahmed Youssef,Full-Stack Web Development,100,94.5,"Node.js, React, MongoDB, Express",Actively Interviewing
+LRN-1002,Nourhan Tariq,Data Science & AI,95,91.2,"Python, Pandas, Machine Learning, SQL",Open to Offers
+LRN-1003,Omar El-Shenawy,Frontend Development,88,85.0,"React, JavaScript, HTML5, CSS3, Redux",Employed
+LRN-1004,Salma Radwan,Mobile Development,100,98.1,"Flutter, Dart, Firebase, REST APIs",Actively Interviewing
+LRN-1005,Karim Hassan,Backend Development,92,89.5,"Node.js, Express, PostgreSQL, Redis",Open to Offers
+LRN-1006,Laila Mahmoud,Data Science & AI,100,97.0,"Python, TensorFlow, Scikit-learn, Data Viz",Actively Interviewing
+LRN-1007,Youssef Adel,Full-Stack Web Development,75,72.4,"JavaScript, React, Node.js",Not Available
+LRN-1008,Mariam Mostafa,DevOps Engineering,90,88.3,"Docker, Kubernetes, AWS, CI/CD",Open to Offers
+LRN-1009,Ali Ibrahim,Frontend Development,100,93.2,"Vue.js, JavaScript, Tailwind CSS",Actively Interviewing
+LRN-1010,Hoda Nabil,Mobile Development,85,82.1,"React Native, JavaScript, Redux",Open to Offers
+LRN-1011,Tarek Mansour,Full-Stack Web Development,96,91.8,"MERN Stack, Next.js, TypeScript",Actively Interviewing
+LRN-1012,Sara Amin,Data Science & AI,100,99.0,"Python, NLP, PyTorch, SQL",Employed
+LRN-1013,Mahmoud Zaki,Backend Development,94,87.6,"Java, Spring Boot, MySQL, Microservices",Actively Interviewing
+LRN-1014,Farida Othman,Frontend Development,80,78.5,"React, CSS, HTML",Open to Offers
+LRN-1015,Ziad Kamal,DevOps Engineering,100,95.5,"Linux, Ansible, Terraform, AWS",Actively Interviewing
+LRN-1016,Rana Fawzy,Full-Stack Web Development,100,96.3,"Node.js, Angular, MongoDB, Express",Actively Interviewing
+LRN-1017,Hassan Saad,Data Science & AI,92,89.9,"R, Python, Tableau, Statistics",Open to Offers
+LRN-1018,Mona Farid,Mobile Development,88,84.7,"Swift, iOS, CoreData",Not Available
+LRN-1019,Amr Essam,Backend Development,100,92.4,"C#, .NET Core, SQL Server",Actively Interviewing
+LRN-1020,Yasmine Gomaa,Full-Stack Web Development,98,90.1,"React, Node.js, GraphQL, PostgreSQL",Open to Offers
+LRN-1021,Khaled Badr,Frontend Development,90,86.5,"JavaScript, React, Figma",Actively Interviewing
+LRN-1022,Nadine Sherif,Data Science & AI,100,98.5,"Python, Deep Learning, OpenCV, Keras",Employed
+LRN-1023,Sherif Wael,DevOps Engineering,95,91.0,"GCP, Docker, GitLab CI, Bash",Open to Offers
+LRN-1024,Dina Fathy,Full-Stack Web Development,100,97.2,"Vue.js, Nuxt.js, Node.js, MongoDB",Actively Interviewing
+LRN-1025,Mostafa Galal,Backend Development,85,81.4,"PHP, Laravel, MySQL",Not Available
+LRN-1026,Noha Ezzat,Mobile Development,96,93.7,"Kotlin, Android, Room, Retrofit",Actively Interviewing
+LRN-1027,Tamer Shawky,Data Science & AI,91,88.2,"Python, BigQuery, Airflow, ETL",Open to Offers
+LRN-1028,Aya Magdy,Frontend Development,100,94.9,"React, Next.js, Tailwind, TypeScript",Actively Interviewing
+LRN-1029,Islam Reda,Full-Stack Web Development,94,89.6,"MERN Stack, Socket.io, Redis",Actively Interviewing
+LRN-1030,Heba Sami,Backend Development,100,95.8,"Python, Django, PostgreSQL, Docker",Open to Offers
