@@ -68,9 +68,7 @@ talent-showcase/
 │   │   └── lib/syntheticDataset.js  deterministic generator
 │   ├── tests/                       node:test suites
 │   └── .env.example
-├── data/legacy_learners_data.csv    legacy learner export (30 real rows)
-├── demo/
-│   └── README.md                    recording guide and timed script
+├── data/legacy_learners_data.csv    legacy learner export (30 real rows)                 recording guide and timed script
 ├── presentation/
 │   ├── Talent_Showcase_Final_Presentation.pptx   10 slides
 │   └── Talent_Showcase_Final_Presentation.pdf    same deck as PDF
@@ -109,6 +107,64 @@ npm run dev                   # app on http://localhost:5173
 ```
 
 Open `http://localhost:5173`.
+
+### Run only the backend
+
+The API needs MongoDB. The seed is needed once, so the data is there.
+
+```bash
+cd server
+cp .env.example .env          # optional: change MONGODB_URI or PORT
+npm install
+npm run seed                  # first time only
+npm start                     # http://localhost:4000
+```
+
+Check it:
+
+```bash
+curl http://localhost:4000/api/health      # database should report connected
+curl http://localhost:4000/api/stats       # totalLearners should be 500
+```
+
+Run the tests without a database: `cd server && npm test` (45 tests).
+
+### Run only the frontend
+
+The frontend calls `/api`, so the backend must be running on port 4000. Vite forwards `/api` to it.
+
+```bash
+cd client
+npm install
+npm run dev                   # http://localhost:5173
+```
+
+If the API runs on another port, set it before starting Vite:
+
+```bash
+VITE_API_TARGET=http://localhost:5000 npm run dev
+```
+
+The frontend has no database of its own. Without the backend, the pages show an error message.
+
+### Run as one app (production mode)
+
+The server can serve the built React app, so one port is enough:
+
+```bash
+cd client && npm install && npm run build      # creates client/dist
+cd ../server && npm install && npm start       # open http://localhost:4000
+```
+
+### Common problems
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `ECONNREFUSED 127.0.0.1:27017` | MongoDB is not running | Start MongoDB (Docker command above) and run the seed again |
+| `No route for GET /api/stats` | An old copy of the server is running | Stop it, copy the current `server/src`, and run `npm start` again |
+| The frontend shows "could not load" | The backend is not running on port 4000 | Start the backend first |
+| `npm ci` fails on Render build | `NODE_ENV=production` skips devDependencies | Use `npm --prefix client ci --include=dev` (already in `render.yaml`) |
+| Dashboard shows 0 learners | The seed has not run against this database | Run `npm run seed` in `server/` |
 
 ## Environment variables
 
